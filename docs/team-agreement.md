@@ -2,13 +2,13 @@
 
 ## Rollen
 
-| Name | Rolle |
-|---|---|
-| Kevin Ertl | Product Owner |
-| Stefanie Gerber | Scrum Master |
-| Martin Wyss | Developer (Schwerpunkt Test) |
-| Christophe Grädel | Developer |
-| Davide Goyanes | Developer |
+| Name              | Rolle                        |
+| ----------------- | ---------------------------- |
+| Kevin Ertl        | Product Owner                |
+| Stefanie Gerber   | Scrum Master                 |
+| Martin Wyss       | Developer (Schwerpunkt Test) |
+| Christophe Grädel | Developer                    |
+| Davide Goyanes    | Developer                    |
 
 ## Zusammenarbeit
 
@@ -19,10 +19,10 @@
 
 ## Sprints
 
-| Sprint | Start | Ende | Milestone |
-|---|---|---|---|
-| Sprint 1 | | | Sprint 1 |
-| Sprint 2 | | | Sprint 2 |
+| Sprint   | Start | Ende | Milestone |
+| -------- | ----- | ---- | --------- |
+| Sprint 1 |       |      | Sprint 1  |
+| Sprint 2 |       |      | Sprint 2  |
 
 ## Product Backlog
 
@@ -49,10 +49,10 @@ Siehe [definition-of-done.md](definition-of-done.md). Eine Story gilt erst als f
 
 ## Unterschriften
 
-| Name | Einverstanden |
-|---|---|
-| Kevin Ertl | [X] |
-| Stefanie Gerber | [X] |
-| Martin Wyss | [X] |
-| Christophe Grädel | [ ] |
-| Davide Goyanes | [ ] |
+| Name              | Einverstanden |
+| ----------------- | ------------- |
+| Kevin Ertl        | [X]           |
+| Stefanie Gerber   | [X]           |
+| Martin Wyss       | [X]           |
+| Christophe Grädel | [X]           |
+| Davide Goyanes    | [X]           |
