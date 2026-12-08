@@ -51,7 +51,7 @@ Siehe [definition-of-done.md](definition-of-done.md). Eine Story gilt erst als f
 
 | Name | Einverstanden |
 |---|---|
-| Kevin Ertl | [ ] |
+| Kevin Ertl | [X] |
 | Stefanie Gerber | [X] |
 | Martin Wyss | [ ] |
 | Christophe Grädel | [ ] |
