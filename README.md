@@ -12,22 +12,22 @@ Projekt im Modul 426 (Software mit agilen Methoden entwickeln), BIS25A.
 
 ## Team
 
-| Name | Rolle |
-|---|---|
-| Kevin Ertl | Product Owner |
-| Stefanie Gerber | Scrum Master |
-| Martin Wyss | Developer (Schwerpunkt Test) |
-| Christophe Grädel | Developer |
-| Davide Goyanes | Developer |
+| Name              | Rolle                        |
+| ----------------- | ---------------------------- |
+| Kevin Ertl        | Product Owner                |
+| Stefanie Gerber   | Scrum Master                 |
+| Martin Wyss       | Developer (Schwerpunkt Test) |
+| Christophe Grädel | Developer                    |
+| Davide Goyanes    | Developer                    |
 
 ## Projektstruktur
 
-| Ordner | Inhalt |
-|---|---|
-| `docs/` | Projektantrag, Team-Agreement, Definition of Done, Sprint-Protokolle |
-| `src/` | Quellcode |
-| `tests/` | Tests |
-| `.github/` | Issue- und Pull-Request-Vorlagen |
+| Ordner     | Inhalt                                                               |
+| ---------- | -------------------------------------------------------------------- |
+| `docs/`    | Projektantrag, Team-Agreement, Definition of Done, Sprint-Protokolle |
+| `src/`     | Quellcode                                                            |
+| `tests/`   | Tests                                                                |
+| `.github/` | Issue- und Pull-Request-Vorlagen                                     |
 
 ## Dokumentation
 
