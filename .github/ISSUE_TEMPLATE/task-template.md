@@ -29,6 +29,9 @@ labels: task
 
 Story Points (Fibonacci, 13+ aufteilen):
 
+- Geschätzter Aufwand: [h]
+- Verbleibender Aufwand: [h]
+
 ## Zugehöriges Issue
 
 - #XX (falls vorhanden)

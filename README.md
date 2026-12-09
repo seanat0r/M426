@@ -34,6 +34,7 @@ Projekt im Modul 426 (Software mit agilen Methoden entwickeln), BIS25A.
 - [Projektantrag](docs/projekt-proposal.md)
 - [Team-Agreement](docs/team-agreement.md)
 - [Definition of Done](docs/definition-of-done.md)
+- [Sprint-Ablauf und Vorlagen](docs/vorlagen/README.md)
 
 ## Arbeitsweise
 
